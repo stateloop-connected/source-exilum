@@ -48,7 +48,7 @@ const _col = new THREE.Color();
 const ATLAS = new Set(['stoneFloor', 'wallAshlar']);
 const TINTED = new Set(['cobble', 'wetStone']);
 const BASE_OF = { wallAshlar: 'stoneWall' };
-const PERIOD = { cobble: 2, wetStone: 2 };
+const PERIOD = { cobble: 2, wetStone: 2, stoneWall: 2 };
 // Atlas geometry: 2x2 grid of 1024px cells (2048 atlas = one HERO bake), each
 // cell mapped to A_WORLD_PER_CELL world units so texel density is UNIFORM across
 // every floor slab — no crisp-stone-beside-blurry-stone. Density works out to
